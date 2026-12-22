@@ -26,7 +26,7 @@ class Solution(object):
             else:
                 helper.next = list1
                 helper = helper.next
-            return self.mergeTwoListsHelper(list1.next, list2, helper, head)
+            return head
         elif list1 is None and not list2 is None: 
             if helper == "flag":
                 helper = list2
@@ -34,7 +34,7 @@ class Solution(object):
             else:
                 helper.next = list2
                 helper = helper.next
-            return self.mergeTwoListsHelper(list1, list2.next, helper, head)
+            return head
         elif list1.val < list2.val:
             if helper == "flag":
                 helper = list1

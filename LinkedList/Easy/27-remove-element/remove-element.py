@@ -9,7 +9,7 @@ class Solution(object):
         size = len(nums)
         while index < size:
             if nums[index] == val:
-                nums[index], nums[size-1] = nums[size-1], nums[index]
+                nums[index] = nums[size-1]
                 size-= 1
             else:
                 index+= 1

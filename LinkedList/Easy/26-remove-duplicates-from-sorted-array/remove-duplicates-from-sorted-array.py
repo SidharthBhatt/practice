@@ -4,6 +4,7 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
+        total = 1
         prev = nums[0]
         index = 1
         while index < len(nums):
@@ -14,8 +15,9 @@ class Solution(object):
 
             else:
                 prev = nums[index]
+                total+= 1
             index+= 1
             
-        return len(nums)
+        return total
     
         

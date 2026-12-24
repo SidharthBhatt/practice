@@ -15,4 +15,4 @@ class Solution(object):
                 end = mid - 1
             else:
                 start = mid + 1
-        return  (start + end)/2 + 1
+        return  int((start + end)/2)+ 1
